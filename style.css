@@ -1,0 +1,85 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    border-radius: 15px;
+    margin: 50px auto; 
+    width: 60%; 
+    box-shadow: 5px 5px #888888;
+    padding: 20px;
+}
+.inputBar {
+    display: flex;
+    gap: 10px;
+}
+.inputBar input {
+    border-radius: 15px;
+    padding: 20px;
+    width: 500px;
+    outline: none;
+    font-weight: 1px;
+    background-color: whitesmoke;
+    border: none;
+}
+.inputBar button {
+    border-radius: 15px;
+    padding: 10px;
+    border: none;
+    background-color: orange;
+    width: 100px;
+    cursor: pointer;
+}
+.container ul {
+    list-style: none; 
+    padding: 0;
+    margin-top: 20px;
+    width: 100%;
+}
+.container ul li {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+    padding-left: 40px;
+    cursor: pointer;
+    line-height: 1.5;
+}
+.container ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    background-color: transparent;
+}
+.container ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+.container ul li.checked::before {
+    background-color: #333;
+}
+.container ul li span {
+    position: absolute;
+    right: 0;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: #555;
+    line-height: 40px;
+    text-align: center;
+}
+.container ul li span:hover {
+    border-radius: 50%;
+    background-color: #d4cece;
+}
